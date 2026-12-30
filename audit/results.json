@@ -1,0 +1,1455 @@
+{
+  "modules": {
+    "Affine.lean": "e599dc798d2644e326e724cdedcad9141f82a731469d0c255e015ec37e6a2594",
+    "AffineCost.lean": "8b305a8d79a63be09753cb59910fa2cdfbdc2d045cf220728d2709baa521bcda",
+    "AffineThreshold.lean": "f48c9037887954763f07d8faa655f3d8a5f87d7b27934ebcf46e4eb44cc4791e",
+    "AffineUpper.lean": "9a1f8ce3be1c97f1cb426916bbc0d2973aaa1d3c0664bc704bc7273baa1fc3b9",
+    "AnalysisBounds.lean": "a51bab7f4a8f8334e388f20ef4b6c8c9b501218649280efcdbbafe522c326486",
+    "BridgeDefs.lean": "d5d0187ecbc0c0e9d4c4176d98abc061e826c95b7ca3b18f5e236939d192ffd8",
+    "ClassicalInputs.lean": "5a6b1cb117fdcb0406023958c253dcedb8600b7d3a18fe0d0c0a0a5642ad3d35",
+    "CutBridge.lean": "e8fb48fe15caa97015a99d50c347c2d91b25861e7694f4c3762eb6b1eaadf278",
+    "CutRefine.lean": "b4915900de43c59ac1b22a38611d7d87c4139a651f815032c0e4e7f2fa79ff6f",
+    "DirectedScale.lean": "25dc617939b4fd3bae052155158d7157af4cbf4c39e45c790d00e4e4a0fd0add",
+    "EntropyAbundant.lean": "a1e09a1b7962280f36e78cd736278ebd9c572cf27ee8cd74ba7e3870dbf24b3b",
+    "EntropyBalanced.lean": "87c80f4498e2eafcd3d742d287bdf12fef94b0968cd6d99752bd25dbcf16916c",
+    "EntropyBounds.lean": "274e0f1f74680a2e5db3f4fd66c888d453e9b870b35887c0d889cfd915753bb1",
+    "EntropyConclusion.lean": "f728f5d055ee26f9cd56fd998826cb6d4a978c555ef61a1cde4bed0e0a55fc28",
+    "EntropyCore.lean": "9153925ce429df01e886484ce63a06439f2ec1de9948a8438e3a17a8017e39e5",
+    "EntropyCount.lean": "4657316e8c62b396c52354cc14623066a1ff0a5b1c999c3730c7b6eaf56a9c92",
+    "EntropyDelete.lean": "cccf420fecf5ddfba3fb57c30f5ec45fa56c30b6b7971d2d82ab6ded4ef72bb4",
+    "EntropyDupBound.lean": "d0b809ea3e527c73e3f55ea1f7e6e6274c6af8b6dd7b03f8d19a7b752b01c9dd",
+    "EntropyExceptional.lean": "a057b6552c7bdd1ca3a1058875703994239c335099c49d50dbd546b21a9a9ec9",
+    "EntropyExceptionalShape.lean": "52ea1f3fa3bbdba9714aa2d59e60f08be67ca9ac33991ac9ce78dd7bbf29b2f4",
+    "EntropyFamily.lean": "4c01bc9427fd633556e768932d21a93a3f322bd8969297a266dfcdea58d1323b",
+    "EntropyFiber.lean": "ff264214259b1672962a9c6b654cd994e43a5347cbc4212a1491c0eac793d302",
+    "EntropyFinal.lean": "fd6e17119b57484d070d53a9df19914943c505a84aa05592eb7ad87637fd0b43",
+    "EntropyHubs.lean": "6c71d323ad6c15cfc359e45d2039d35d40b0c6366f6d62083b3a949de5333aa6",
+    "EntropyJoint.lean": "c58c8328bfe18febc1a2adf206d969c0349166ef8c968d8f5b2aa107aa401ae8",
+    "EntropyLargeFiber.lean": "9e6c6874b8a55f7790a4b4ff353f5b3bee933dc177a25e3da937bb0229db64f1",
+    "EntropyLayout.lean": "7485021b260bb5400e3a47525cc02ae283cbc61a1b145b4a3910d614f3a88f7f",
+    "EntropyLoss.lean": "6246b954e638f4b8e5a6bb05c76360309334dbf699e1a5b4e4cb39a30a0cbc9a",
+    "EntropyLower.lean": "0f7fd6e4ea75998e0ad7578550b63a439ef5a16de422bfc09a845e57180e7f84",
+    "EntropyMaskScore.lean": "160247ff78cc04d4c46fb7394bd62e6966d883332c5cbad47cf788a4a46cd433",
+    "EntropyOptions.lean": "3327d16a39a360b2fd083ab34fb03f8a95e48ed106c958aee136ce17c181605d",
+    "EntropyOrdered.lean": "980ecc20339749f9b4108ea92064159ed694cd20744313894d428d69f65a7d33",
+    "EntropyOutside.lean": "27ce3396c03d8c8d61e4295105968506cc22abae15fb6e812fd773663341175f",
+    "EntropyPair.lean": "2a66e5b6f9f4cb531fbaa925bcf17db697642e8b8a5091856c76362e6f1a863c",
+    "EntropyRich.lean": "a88508ae3bc10b45c60f6c16726439aeb70230e077aec2d0566c7df4d4013017",
+    "EntropyShapeEnd.lean": "f9295caa130090f97dca23cbf25b5cdcebea11b33aa106d108386bd9c42fadb7",
+    "EntropySide.lean": "157f8fc9d1b034f029edc1223c77d69ee92e12d157ed514447d4a3c98e5ee0c4",
+    "EntropyStability.lean": "e7216fd0dde36ee94719401eb510cd0da9d4136bfbf88e3aa960b4c944b7abb8",
+    "EntropyStrict.lean": "2d73c36fe046f3d875b3b1fd5b251bd39daaf8aec18d98f12837a441404ea0b4",
+    "EntropyTail.lean": "ddad4ff64150f5d77a2e34dcca7647ea685d385228a317edcbd43e5728d0ca18",
+    "EntropyTangent.lean": "f0bc5b62894788fedb0c9d90767f9b352f530d28188954c908ebdafd716ab5c7",
+    "EntropyTies.lean": "d6efada0513b9c0c6bc4c7eb5b20a0be1c94d469c40abee9d27277b64f76d7b9",
+    "EntropyTruncBoth.lean": "1c9ef93cdd94ae4e7148b36596c8754ccbb767fabbee18d78845b6c9cea6c221",
+    "EntropyTruncated.lean": "0ddd3558a4aaef39a97bcc4619ea6c9b4da74f1af4743d1d567de742263f4bc7",
+    "EntropyTwoSides.lean": "f6ac687bb89a96a4bffea09c379a019b356ff2f521b519a132d2f09e96b3f1ba",
+    "EntropyTypical.lean": "283fb6305389865443014bfc413184de3ea594ce9b39de0edfcc70be53b1605b",
+    "EntropyWeight.lean": "f805d65c66aecd672d882987e8c3918138337a3d5d292c7f4a3dcccc9f3431b4",
+    "EntropyWrite.lean": "9c2ea143d740add806a189d3abc64630244b9ea2a5a2ecafaaedcea2495efdc3",
+    "FiniteSupport.lean": "aacc2d8de94cc8e454fc4575c062534be21c931ba715b2e3f81a90b845484889",
+    "Gram.lean": "76988de1dc5fd9b83944edef857d85fe728d09d1a36faf9edd8594e2e764353c",
+    "Grid.lean": "ea539865b6eda68cb6f40563bcb7f3dd07f40336977ad3a58586795c3069dbe8",
+    "GridAsymptotic.lean": "49c186c0e4b8d8d0f87ba83dce32b9c5b010cfb8ca9e8d6f556a23eef6568710",
+    "GridChoice.lean": "71a0021795937b79c49c1863bc04589ca8ed475e1ea62db5dc13567578c3e8ea",
+    "GridChops.lean": "a22761a1b7a3f49a06a4df77afd1c0b48e2fc9361efc83eefa569cd873c730b0",
+    "GridCodes.lean": "aa2876d74cab6a450a0adc8951439bce0a8bf268112d20385d6cae1b5a9226db",
+    "GridComb.lean": "c3097485de4b13ad82f8c46bd4db7a5485169905e43def486c881f7cf2f13654",
+    "GridLeaf.lean": "824e82068e359aeca51d94a19520ec867543408943ef728f930cac763ce9551e",
+    "GridSocket.lean": "46fa7c90c7924e50eebee91b0f6bd8061f988989776c208a398504465ea5355d",
+    "GridTable.lean": "cddf02ebda8191cbd10d9e9081ea52bcac2c31fa4bf31053391414059831476d",
+    "GrowthBound.lean": "f846ad0edccc519223cbcb17d1b029f406c3ac706c8d2c7851277b424b63b298",
+    "KleinClone.lean": "376c89a16c3161dcbe6bd84fc900f529f1150aaebfa7bf817ab827367c1447de",
+    "KleinCount.lean": "202f1efb8cf1bb9d8cdf920f36c3d66169b52ca9933dcd780111dd592ed2e153",
+    "KleinDirected.lean": "8ceeecfe0aa2c78d596609df6477ef07648d6b77a54e5c769b1108759da4f245",
+    "KleinExtract.lean": "62095da0668a36c7793c324ea4b91ff6be2ec0de9132f2a2fe480c9e9790f539",
+    "KleinMain.lean": "fd43fb1b6a9fb7254edda522e03210e6a2f4ad37566b693dc4af23fa7cdce415",
+    "KleinOrder.lean": "a6c80166dc9cd0ac6c0b31bfe94395c93b43ae5283f75f61615551ec699e3b7e",
+    "KleinPSD.lean": "f16b16a7d3b0b7e632591119a5c2ce4e5734e0987afcd3b12f3807fd1f0a05e6",
+    "KleinProjection.lean": "8c7c055973d1463dfe4fcf8e031bc603f7040b29e60f5db5b6461e43a3b78f59",
+    "KleinSupport.lean": "8e1909f0c4aa4231c00309ed13c547fac206b53a4ed08481932db8c8085d8c2f",
+    "KleinTower.lean": "a4b8f938082cf0479e256102612a83d119b35d1bec68446e49c4dfe19336f028",
+    "KleinWindows.lean": "92c32ab757c57fd87f11bc0b32ad17ab511c3bc1d4901629a4a5c919f76d755d",
+    "MainResults.lean": "511e2d0dc5af80cee7cdd3899a721aee0a9175a2cb1f9b46613207041be0dae6",
+    "MaskCount.lean": "c063c842502096d9d6ff6ca7becd817795bcc04713b3f21d6b413d044f920fd0",
+    "MaskFar.lean": "40488e5f4aabb04fd9aec8da486a10efca620f0293dda8fc1aed8fe18781e322",
+    "MaskLimit.lean": "69a69eaecc218352492b597b812a4aa2e97e22452fb3e5435b2dcd77f273440d",
+    "MaskOrdered.lean": "4b51d69be53a6264d1e94e65b0ead4ff2ca908da8e8c7df2aa0f94a550c58922",
+    "MaskSqueeze.lean": "4a550b53b96e304fca6fbab0595b5adf8fb9765481d62d9484f56d8e0ade0e8d",
+    "MaskUnordered.lean": "c6defb1d681464e858826e4b38aa22a5b4baf26ecc7d20f059b2b6fbbb46ec69",
+    "NearLinear.lean": "b456ae3fda08bb14fb0833c36eb184d169bffec7afa3b17647523ec132aef012",
+    "ProjBridge.lean": "1ada3e6cbe909b4dceeae5293b3320424131fc75a43f164ebcf1e9f01aaf2d25",
+    "RegDefs.lean": "c69899304b8e6412c5457f9da4bf92ccb852a8db3b3f7eddcc662bcfd94d5c71",
+    "RegIter.lean": "19bf3b107b166b2ff410ede65ef7a5bece3f65466690b8f75e0dbcfc7574dfed",
+    "Regularity.lean": "3f911bf7304f42ed4c9daead33f12605769f806551bbdfff04bd2a23cb59e131",
+    "Review.lean": "2611890bbdcb19d8e9eab9080f14e51e484df6fca22563f4834c17c12ee93359",
+    "SchurProof.lean": "a095d799afb2ba53ba3105aadb0310083e0da9407c31dace205ca448a9129fdb",
+    "SharedWalk.lean": "c8ac910cb0fe24a99b8d10cd72ad614ba2580a744625e13e012765fbe6492ca7",
+    "Subfamily.lean": "d088630c8e878d76f746d1ddc552b0eedbc1c0072d897755308d658ec5c4d7b3",
+    "SubfamilyFull.lean": "b88a4fecdd53986284997108dde9fd288c4e8c0640088cee73f0e2491eba9da5",
+    "SupportBridge.lean": "0d1989ca98dabfc3d3c95e0e5d9dc301184846cc183a14ec5ef22344f335d5ab",
+    "Threshold.lean": "d58a8ec9edb67fcebcff3291c1da17d8841688e53adbb17bd7b13b81ea2a60ab",
+    "TowerGrowth.lean": "64ec15649e76991098dbc54930fb8567852874f0d24e1bc1ac9a439fefde5ffb",
+    "Undirected.lean": "9c38e933dd060cac9a7821a1c595a98509f0fc342bd24c6d3470d4c532866b92",
+    "UnorderedCount.lean": "1c9915bb6be6f4edc94f97b3fd23c35c5f2ce80626cd4ab6aaec8e497c215671",
+    "UnorderedLarge.lean": "dd36bf3c775689d164ac25dbe98fc85ec7bb96814fb87806c4083bd5950c8b24",
+    "UnorderedLayout.lean": "5e2b2b3690d3b8dab945c3fd788fb56d7cbee188f3c32dc1dcd683149011831b"
+  },
+  "axioms": {
+    "BitScale.boundedSystem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.cellValid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainExists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainLength": [
+      "propext"
+    ],
+    "BitScale.chainLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainMinimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainUnique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.columnValid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.covers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.distancePotential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.double": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.dropWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.equalGap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.existsOptimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.finiteSharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.forceTest": [
+      "propext"
+    ],
+    "BitScale.forceTie": [
+      "propext"
+    ],
+    "BitScale.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.liftWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.listBest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.optimal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.orderCompression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.preserveRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rankLimits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rankStrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rankedArc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.realized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rowValid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.shortPrefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.simplifyWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.sizeChoice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.smallRootLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.smallRootUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.sparseDet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.suffix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.tie": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.twoRootBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.twoRoots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.uniqueByOpt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.weakDouble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.weakPass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.weakRectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClassicalInputs.schurProved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Affine.average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Affine.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Affine.sameTrip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Affine.theoremSeven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Affine.tripWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Affine.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Count.collision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Count.noFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Count.reorder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Count.sixEdges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Count.sizeBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.abundant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.across": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.actualProper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.almostFull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.cheapHalf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.childEq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.concentration": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.covering": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.decodeAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.deleteLong": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.doubleCode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.dupEntropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.duplicated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.encode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.endsDifferent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.entropyLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.entropySqueeze": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.entropyUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.exceptionalFiber": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.extraBudget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.fiberShape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.finiteBudget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.fixedMaskEntropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.fixedMaskUnordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.fixedUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.genericExceptional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.hubClosed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.hubGap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.hubOptimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.hubReversible": [
+      "propext"
+    ],
+    "KleinSwap.Entropy.individual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.insideInj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.listBudget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.maskEntropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.maskScore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.omissionLoss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.omit54": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.optionCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.orderedAndUnordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.orderedLarge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.orderedLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.orderedSmall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.pairCode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.payLoss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.ratioBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.retained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.richMask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.scoreGap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.shapeUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.shortRecord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.sideCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.smallTrunc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.stableMask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.starStrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.strictCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.strictForEverySize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.strictLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.strictRecover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.structureEnd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.tailProbability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.theorem12Structure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.trap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.truncBoth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.truncScore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.truncations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.typicalSystems": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.uSizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.uTruncations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.uncovered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.unorderedLarge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.unorderedSmall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.unorientedLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.upperFar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.upperFinite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Entropy.weightedCode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Gram.gramBounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Gram.noGramPattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.Pads.strictFamily": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.Pads.tiedFamily": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.arcBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.baseTable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.chooseArm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.chopsConsistent": [
+      "propext"
+    ],
+    "KleinSwap.Grid.climb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.consistentCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.eitherArm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.independence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.leaf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.lensBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.pricePos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.sandwich": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.strictConsistent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.strictCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.switchChoice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Grid.theorem13": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Growth.closedForm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Growth.cost_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Growth.endBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Growth.etaBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Growth.k_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Growth.m_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.cloneFibers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.cutBridge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.cutRefine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.energyIncrement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.firstGood": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.nestWith": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.nested": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.proj_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.projected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.psd_proj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Regularity.pythagoras": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.badFew": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.crossing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.fourLines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.noCopy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.proportional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.theoremEight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.theoremEightLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.theoremEightUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Subfamily.variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.coarseOverlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.overlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.projectedDensity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.rawDensity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.region": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.supportFloor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.twoTests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Support.weightedTest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Walk.join": [],
+    "KleinSwap.Walk.split": [],
+    "KleinSwap.allScale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.atMostOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.avoidClones": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.badSmall": [
+      "propext"
+    ],
+    "KleinSwap.branching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.breakTies": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.cauchyList": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.claimedWindowCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.cloneNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.clonePSD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.commonCap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.cost_join": [
+      "propext"
+    ],
+    "KleinSwap.countLe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.crossDensity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagAllScales": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagLogarithmic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagPreserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagUnion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.degreeSquare": [
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.denseColorPools": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.denseExpansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.departure": [],
+    "KleinSwap.diag": [
+      "propext"
+    ],
+    "KleinSwap.directedBase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedBranching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedLarge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedPreserver": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.energyBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.entropyBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.excess_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.extract": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.finiteSupportProof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.forcedReverse": [],
+    "KleinSwap.greedyFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.incidence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.interchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.iteratedUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.lemmaFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.lemmaFourParams": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.logStar_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.longRoutes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.massExpansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.massLe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.noTriple": [],
+    "KleinSwap.noWindowPattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.orderOfMem": [
+      "propext"
+    ],
+    "KleinSwap.orderedConsistency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pairIdentity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pathsEq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.perturb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pickThree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pickTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.potentialDrop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.retainedSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.sameSegment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.segmentBranching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.segmentCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.segmentLogarithmic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.separatedSums": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.simpleEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.subClaims": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.symmetricTies": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.theoremOneDAG": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.theoremOneIterated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.theoremOneUndirected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.totalAdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.totalCong": [
+      "propext"
+    ],
+    "KleinSwap.totalConst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.totalMono": [
+      "propext"
+    ],
+    "KleinSwap.totalMul": [
+      "propext"
+    ],
+    "KleinSwap.trimmedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.undirectedUnion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.uniformDeviation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.uniqueSegment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.varianceControl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.winOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.winSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.windowCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.windowsOrSmall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SharedWalk.lastArc": [],
+    "SharedWalk.simpleDAG": [
+      "propext"
+    ]
+  }
+}
