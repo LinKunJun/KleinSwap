@@ -8,9 +8,17 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-24.04
+    env:
+      LEAN_NUM_THREADS: "2"
+      PYTHONUNBUFFERED: "1"
     timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
+      - name: Reserve disk space for Lean and Mathlib on the hosted runner
+        run: |
+          df -h /
+          sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup
+          df -h /
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
       - run: python3 verify.py --source-only
@@ -24,4 +32,8 @@ jobs:
           lake update
           lake exe cache get
       - name: Build and replay axiom checks
-        run: python3 verify.py
+        run: |
+          (while sleep 90; do date -u; df -h /; free -h; find .lake/build/lib/lean -name '*.olean' 2>/dev/null | wc -l || true; done) &
+          monitor=$!
+          trap 'kill "$monitor" || true' EXIT
+          python3 verify.py

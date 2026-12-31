@@ -1,5 +1,6 @@
 name = "path_systems"
 version = "0.1.0"
+allowNonModules = true
 defaultTargets = ["MainResults"]
 
 [[require]]
