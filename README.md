@@ -1,6 +1,14 @@
 # KleinSwap in Lean 4
 
-Formal proofs accompanying KleinSwap. The [theorem index](THEOREMS.md) identifies the manuscript versions by SHA-256 and links each covered result to its Lean declaration. The [assumptions register](ASSUMPTIONS.md) distinguishes imported mathematical inputs from axioms reported by the kernel.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.47691-b31b1b)](https://arxiv.org/abs/2612.47691) [![Lean](https://img.shields.io/badge/Lean-4.37.1-315782)](lean-toolchain) [![Lean verification](https://github.com/LinKunJun/KleinSwap/actions/workflows/lean.yml/badge.svg)](https://github.com/LinKunJun/KleinSwap/actions/workflows/lean.yml)
+
+**[Weighted Distance Preservers via Four-Path Tail Swaps](https://arxiv.org/abs/2612.47691)**
+
+Peiyuan Lin · arXiv:2612.47691 · 2026
+
+Start with the [theorem index](THEOREMS.md) to locate a result in the Lean source and check the SHA-256 fingerprint of the manuscript. The [assumptions register](ASSUMPTIONS.md) distinguishes explicit hypotheses from kernel axiom dependencies.
+
+The recorded axiom reports for the selected declarations contain only standard Lean dependencies. See the theorem index for the hypotheses and scope of each statement.
 
 ## Build
 
@@ -28,3 +36,7 @@ The snapshot includes 95 Lean files and 281 selected declaration reports. [Raw o
 - `ASSUMPTIONS.md` records classical inputs.
 
 The formal statements specify exactly what was checked. The correspondence to prose is a separate mathematical judgment. This collection covers the results listed in the index.
+
+## License
+
+The code is distributed under the [Apache License 2.0](LICENSE).

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the accompanying preprint when using these proofs."
+type: software
+title: "KleinSwap in Lean 4"
+authors:
+  - family-names: Lin
+    given-names: Peiyuan
+repository-code: "https://github.com/LinKunJun/KleinSwap"
+license: Apache-2.0
+references:
+  - type: preprint
+    title: "Weighted Distance Preservers via Four-Path Tail Swaps"
+    authors:
+      - family-names: Lin
+        given-names: Peiyuan
+    year: 2026
+    url: "https://arxiv.org/abs/2612.47691"
