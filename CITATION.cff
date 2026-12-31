@@ -7,6 +7,10 @@ authors:
     given-names: Peiyuan
 repository-code: "https://github.com/LinKunJun/KleinSwap"
 license: Apache-2.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25821068"
+    description: Zenodo DOI for all versions
 references:
   - type: preprint
     title: "Weighted Distance Preservers via Four-Path Tail Swaps"
